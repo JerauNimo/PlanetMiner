@@ -177,6 +177,7 @@ public class PlanetGeneratorV2 : MonoBehaviour
             GameObject island = Instantiate(prefab, worldPos, Quaternion.identity, transform);
             island.transform.up = dir;
             island.transform.localScale = Vector3.one * planetRadius * Random.Range(islandScaleRange.x, islandScaleRange.y);
+            GetComponent<FloatingRocks>().objects.Add(island.transform);
             spawnedObjects.Add(island);
         }
 

@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{4C9926FB-FE5B-37B1-B339-591225757B1A}</ProjectGuid>
+    <ProjectGuid>{B6B2BE63-0793-0152-BDA6-747E3EEE1F48}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
@@ -61,10 +61,11 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.2.10f1\Editor\Data\Tools\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Assets\PlanetGenerator.cs" />
-    <Compile Include="Assets\InputSystem_Actions.cs" />
+    <Compile Include="Assets\_scripts\PlanetGenerator.cs" />
+    <Compile Include="Assets\_scripts\InputSystem_Actions.cs" />
     <Compile Include="Assets\TutorialInfo\Scripts\Readme.cs" />
-    <Compile Include="Assets\PlayerController.cs" />
+    <Compile Include="Assets\_scripts\PlayerController.cs" />
+    <Compile Include="Assets\_scripts\FloatingRocks.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

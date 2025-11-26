@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{BA8A4285-FCB3-8176-F2AB-63BD4A3A1D1C}</ProjectGuid>
+    <ProjectGuid>{7D543837-3A39-B837-7779-A853893EBC83}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp-Editor</AssemblyName>
@@ -1339,7 +1339,7 @@
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="Assembly-CSharp.csproj">
-      <Project>{4C9926FB-FE5B-37B1-B339-591225757B1A}</Project>
+      <Project>{B6B2BE63-0793-0152-BDA6-747E3EEE1F48}</Project>
       <Name>Assembly-CSharp</Name>
     </ProjectReference>
   </ItemGroup>

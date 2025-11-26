@@ -395,6 +395,7 @@ GameObject:
   - component: {fileID: 469298881}
   - component: {fileID: 469298880}
   - component: {fileID: 469298879}
+  - component: {fileID: 469298883}
   m_Layer: 0
   m_Name: PlanetGenerator
   m_TagString: Untagged
@@ -430,10 +431,10 @@ MonoBehaviour:
   mountainNoiseThreshold: 0.169
   mountainScaleRange: {x: 0.1, y: 0.5}
   islandPrefabs:
-  - {fileID: 1214517472503224951, guid: 38dbcd9e922bd914abee71b85b5c3c1a, type: 3}
-  - {fileID: 4321730877114285680, guid: 7db47b43d11a1a94a83043e5f9c0dd4c, type: 3}
-  - {fileID: 7363569502895533903, guid: 5575ab0b19e22914c966176dc6ca946c, type: 3}
-  - {fileID: 9072385689289679178, guid: 37b9b877b818c224fb13023fd85c174a, type: 3}
+  - {fileID: 8915499238065236794, guid: 90b2ee39f4b6c6d4da5999947ab67be0, type: 3}
+  - {fileID: 1430878226688899061, guid: 27f8f765890aba14b908d0ede66b2318, type: 3}
+  - {fileID: 8114600924028484287, guid: e66cb15f22a1c774387d321ee47d271a, type: 3}
+  - {fileID: 709606190661600513, guid: df560bbcfede49047adbb80ade3598b5, type: 3}
   islandCount: 50
   islandAltitudeRange: {x: 1.5, y: 2.5}
   islandScaleRange: {x: 0.05, y: 0.25}
@@ -520,6 +521,22 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &469298883
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 469298878}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b67376bf395d5dd418d05bdd0480e8ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FloatingRocks
+  objects: []
+  floatAmplitude: 0.5
+  floatFrequency: 1
+  rotationSpeed: {x: 0, y: 50, z: 0}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
